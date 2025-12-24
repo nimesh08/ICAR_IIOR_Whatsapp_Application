@@ -1,0 +1,1334 @@
+
+SUNFLOWER
+PACKAGE OF PRACTICES FOR
+INCREASING PRODUCTION
+ICAR-Indian Institute of Oilseeds Research
+Rajendranagar, Hyderabad
+Citation
+SUNFLOWER:
+PACKAGE OF PRACTICES FOR INCREASING PRODUCTION
+ICAR - Indian Institute of Oilseeds Research
+Rajendranagar, Hyderabad
+7th Revised Edition: February, 2020
+Editors
+K. Ramesh
+S.N. Sudhakara Babu
+H.P. Meena
+R.D. Prasad
+P.S. Srinivas
+A. Vishnuvardhan Reddy
+Published by
+The Director
+ICAR- Indian Institute of Oilseeds Research
+Rajendranagar, Hyderabad - 500 030
+Computer typesetting
+Printed at
+CONTENTS
+Introduction
+1
+Areas of Cultivation
+2
+Production Problems
+2
+Climate
+3
+Soils
+3
+Hybrids/Varieties
+3
+Cropping System
+4
+Intercropping
+4
+Crop sequences
+5
+Crop rotations
+7
+Agronomic Management
+8
+Tillage and seed bed preparation
+8
+Seeding time
+8
+Seed rate
+9
+Pre-soaking and seed treatment
+9
+Spacing and plant population
+9
+Thinning
+10
+Manures and Fertilizers
+10
+Sulphur fertilization
+12
+Boron application
+12
+Weeding and interculture
+12
+Moisture conservation practices
+13
+Irrigation management
+13
+Supplemental pollination
+13
+Crop Protection
+14
+Bird damage
+14
+Harvesting and Threshing
+14
+Realizable Yield Potentials
+15
+Some Critical Dos and Don'ts
+15
+Introduction
+Sunflower is an important oilseed crop and its oil is considered as premium
+because of its high poly unsaturated fatty acid content with high level of linoleic acid
+and absence of linolenic acid. The average area between 2013-14 to 2017-18 was
+4.825 lakh ha with a production of 3.4 lakh t. Low productivity is mainly due to its
+production under sub-optimal agro-ecological conditions. However, the crop has high
+realizable productivity potential in the country with the adoption of available
+improved production technologies. Major fluctuation in cultivated area of sunflower is
+directly influenced by prevailing market prices whereas fluctuations in productivity
+are due to biotic and abiotic stresses. The magnitude of variation in productivity can
+be buffered by adopting sound package of practices resulting in stabilizing the
+sunflower production in the country.
+Areas of Cultivation
+Karnataka, Maharashtra and Andhra Pradesh (average area during 2013-14 to
+2017 was 2.9, 0.59 and 0.37 lakh ha respectively) are the major sunflower growing
+states in the country. The other sunflower producing states are Tamil Nadu, West
+Bengal, Bihar, Punjab, Haryana, Odisha and Uttar Pradesh wherein the crop is grown
+during rabi/spring/summer season. Sizeable area of sunflower can also be found in
+rice fallow situations in well-irrigated/tank-fed and irrigation command areas of
+Karnataka, Andhra Pradesh and Tamil Nadu. West Bengal and Odisha are emerging
+as promising regions for rice fallow sunflower.
+Production Problems
+Traditional Areas
+Karnataka, Andhra Pradesh, Maharashtra and Tamil Nadu
+Erratic rainfall distribution with occurrence of drought in the growing season
+Indiscriminate cropping in marginal soils without proper crop rotation
+Absence of thinning to remove excess plant population
+Inadequate and imbalanced fertilization of major, secondary and micro nutrients
+Poor moisture conservation practices.
+Poor plant stand establishment due to soil crust in Alfisols
+Poor seed setting due to continuous rains and cloudy weather during kharif season.
+Pollen desiccation due to high temperature at pollination stage during summer.
+Infestations of capitulum borer, defoliators, sucking pests, mealybug and cut
+worm.
+Necrosis, Alternaria, rust and downy mildew diseases.
+Bird damage when grown in isolated pockets.
+Non-traditional areas
+Punjab, Haryana, Bihar, Odisha, Chhattisgarh and West Bengal
+Late sowing of the crop after harvest of potato/mustard/cotton/rice
+Non-availability of early maturing hybrids
+Timely availability of quality seed
+Salinity in West Bengal and Haryana
+Capitulum borer, defoliators and sucking pests.
+Cut worm succeeding potato crop
+Stem rot, root rot and head rot
+Bird damage when grown in isolated pockets.
+Climate
+Nearly 40% of sunflower in India is grown in kharif and the rest in rabi/summer
+and spring seasons. In Northern India, the crop is grown mainly in spring/zaid season.
+The seasonal rainfall requirement for a good crop of sunflower is about 500 mm,
+although crop can be grown with a well distributed rainfall of 300 mm. The crop
+requires a cool weather during germination and seedling growth, warm weather from
+seedling up to flowering and non-cloudy sunny days during flowering to maturity.
+The ideal conditions for best sunflower production are that, in kharif, flowering period
+should not coincide with continuous rain/drizzle and in summer, temperature during
+flowering period does not cross 38-40°C. In general, a temperature of 20 to 25°C
+during the growing period is optimum.
+Soils
+Sunflower performs well on a wide range of soils such as sandy loams, black soils
+and alluviums. Nevertheless, it does best on fertile, well-drained neutral soils. As a
+rainfed crop during rabi season, sunflower can profitably be cultivated in moisture
+retentive soils like Vertisols. The ideal pH is around 6.5 - 8.0. It can tolerate slight
+alkaline conditions but not acidity. Water-logging areas should be avoided. Adequate
+drainage is critical.
+Hybrids/Varieties
+Sunflower varieties released for cultivation by public sector
+Variety
+Year of
+Yield
+Days to
+Oil
+Area of
+Salient features
+release
+(kg/ha)
+maturity
+(%)
+adaptability
+Mordern
+1978
+800-1500
+80-85
+34-35
+All India
+Dwarf and early variety
+SS-56
+1988
+800-1400
+82-88
+34-36
+Maharashtra
+Early variety
+GAUSUF 15
+1993
+1200-1800
+92-98
+35-39
+Gujarat
+Tolerant to Alternaria leaf
+(Guj. Sun-1)
+spot and rust
+TNAU-SUF-7
+1995
+1000-1700
+85-90
+38-41
+All India
+-
+PKVSF-9
+1996
+1300-1600
+82-85
+38-40
+Vidharba region
+Moderately resistant to
+(AKSF-9)
+of Maharashtra
+downy mildew and
+Alternaria
+LS-11
+1998
+1000-1800
+85-90
+36-39
+Maharashtra
+Tolerant to downy mildew,
+(Sidheswar)
+rust and Alternaria leaf spot
+DRSF-108
+2004
+900-1800
+95-100
+36-39
+All India
+High oil
+CO-5
+2005
+1000-1700
+85-90
+39-42
+Tamil Nadu
+-
+TAS-82
+2005
+800-1200
+90-100
+40-42
+Maharashtra
+Black seeded variety
+LSF-8
+2006
+100-1400
+90-95
+36-39
+Maharashtra
+Tolerant to downy mildew,
+rust and Alternaria leaf spot
+DRSF-113
+2007
+1000-1500
+90-98
+36-39
+All India
+High yield
+Phule Raviraj
+2009
+1795
+90-95
+34
+Western
+Tolerant to Necrosis,
+Maharashtra
+Alternaria and capitulum
+borer.
+RSFV 901
+2010
+1200-1400
+90-100
+39-42
+Zone I and II of
+Resistant to rust and tolerant
+(Kanthi)
+Karnataka
+to necrosis and Downey
+Bengaluru and
+mildew
+Raichur
+Sunflower hybrids released for cultivation by public sector
+Hybrid
+Year of
+Yield
+Days to
+Oil
+Area of
+Salient features
+release
+(kg/ha)
+maturity
+(%)
+adaptability
+BSH-1
+1980
+900
+85
+41
+All India
+Resistant to rust
+and downy mildew
+APSH-11
+1987
+1200
+90-95
+41
+AP
+-
+LSH-3
+1988
+1200
+95
+39
+Maharastra
+Resistant to downy
+mildew
+KBSH-1
+1992
+1400
+90
+43
+All India
+High oil
+PSFH-67
+1993
+1300
+95
+41
+Punjab
+-
+PKVSH 27
+1996
+1300-1400
+85-90
+39
+Vidharba region
+Moderate resistant
+of Maharashtra
+to downy mildew
+DSH-1
+1997
+1300
+85
+40
+North Karnataka
+Resistant downy
+mildew
+TCSH-1
+2000
+1500
+85-90
+39
+Tamil Nadu
+Tolerant to
+Alternaria and rust
+KBSH-41
+2002
+1300-1500
+90-92
+39-41
+Karnataka
+Tolerant to
+moisture stress
+KBSH-42
+2002
+1300-1500
+90-92
+38-41
+Karnataka
+Tolerant to
+moisture stress
+PSFH-118
+2002
+1400
+85-88
+40
+Punjab
+Resistant to stem
+and head rot.
+KBSH-44
+2003
+1400-1600
+95-98
+36-38
+All India
+Resistant to downy
+mildew
+LSFH-35
+2003
+1400-1500
+Medium
+39-41
+Maharashtra
+Resistant to downy
+(Maruti)
+mildew
+NDSH-1
+2003
+1400
+88-90
+40
+Andhra Pradesh
+Early maturing
+(NDSH-15)
+hybrid
+RSFH-1
+2004
+1300-1500
+95-100
+39-41
+Karnataka (Zone
+High oleic hybrid
+2 and 3)
+HSFH-848
+2005
+1800-2400
+90-95
+41-42
+Haryana
+Dwarf hybrid
+DRSH 1
+2006
+1300-1600
+92-98
+42-44
+All India
+High oil
+KBSH-53
+2009
+1700-2700
+95-100
+42-44
+Karnataka
+Resistant to
+powdery mildew
+PSFH-569
+2009
+2232
+95-100
+40
+Punjab
+High oil, early
+hybrid
+RSFH130
+2009
+1800-2000
+95-100
+39-42
+Karnataka
+Tolerant to
+(Bhadra)
+Alternaria leaf
+blight
+Phule Bhaskar
+2015
+1807
+80-85
+37.9
+Maharashtra
+Moderately resistant
+to bud necrosis,
+powdery
+mildew
+and Alternaria leaf
+spot
+PSH 1962
+2015
+2054-2300
+99
+41.9
+Punjab
+Medium duration
+suitable for spring
+season
+RSFH 1887
+2016
+1800-2200
+95-100
+38-40
+Karnataka
+Tolerant to
+Necrosis and
+Alternaria leaf spot
+LSFH 171
+2016
+1800-2000
+90-95
+All India
+Resistant to downy
+34-35
+mildew disease
+PDKVSH 952
+2016
+1500-1800
+90
+36.8
+Maharashtra
+Moderately
+resistant to
+Powdery mildew
+and leaf hopper
+CoH 3
+2018
+2150
+90-95
+42
+Tamil Nadu
+Resistant to
+(rainfed)
+necrosis, powdery
+2410
+mildew and
+(irrigated)
+Alternaria leaf spot
+KBSH 78
+2018
+1000-1200
+82-85
+39-41
+Karnataka
+Early duration
+(rainfed)
+hybrid
+1700-2300
+(irrigated)
+Seed yield potential under better management will be higher than the average yield
+levels.
+Cropping Systems
+Intercropping
+The availability of wide range of early and medium duration varieties and hybrids
+responsive to inputs and management and its relatively less thermo-and photo-
+insensitivity renders sunflower an ideal crop for all seasons. This would modify the
+weed and insect assemblages between sole crop of sunflower and intercrops and to be
+more diverse and productive in intercrops than in sole sunflower. Due to its wider
+adaptability, the crop is ideally suited for intercropping system. With major crops and
+varieties having 120 to 140 days duration, sunflower with 75 to 100 days duration
+forms a perfect match to provide best time complementarity to achieve higher system
+productivity with minimum competition under intercropping situations.
+Efficient intercropping systems identified in different agro-climatic zones are
+presented below:
+State
+Soil type
+Efficient intercropping
+Row ratio
+Karnataka
+Alfisols
+Grounndnut+sunflower
+4:2, 3:1
+Alfisols
+Pigeonpea+sunflower
+1 :2/1:1
+Vertisols
+Pigeonpea+sunflower
+3:1
+Alfisols
+Fingermillet+sunflower
+4:2
+Maharashtra
+Vertisols
+Pigeonpea+sunflower
+3:3
+Vertisols
+Soybean+sunflower
+2:1
+Vertisols
+Groundnut+sunflower
+6:2
+Andhra Pradesh
+Alfisols
+Groundnut+sunflower
+4:2
+Alfisols
+Pigeonpea+sunflower
+1 :2
+Alfisols
+Castor+sunflower
+1: 1
+Tamil Nadu
+Alfisols
+Groundnut+sunflower
+3:1
+Alfisols
+Castor+sunflower
+1:1
+Gujarat
+Alfisols
+Groundnut+sunflower
+1:1
+Vertisols (irrigated)
+Castor+sunflower
+1:1
+Non-traditional areas
+Inceptisols
+Urdbean/mungbean+
+4:2/3: 1
+sunflower
+Sunflower + pigeonpea and sunflower + groundnut in predetermined row
+proportions are popular in southern states. The intercropping of sunflower + castor in
+Andhra Pradesh and Gujarat, sunflower + soybean in Marathwada and Vidarbha
+region of Maharashtra, sunflower + urdbean in Uttar Pradesh are found to be efficient
+for increasing productivity and monetary returns. On an average, groundnut +
+sunflower registered 36% yield advantage while pigeonpea + sunflower gave 23%
+higher additional yield advantage over sole crop of sunflower. Mungbean/sesame
+crops were not feasible for intercropping with sunflower in the spring season in Indo
+gangetic plain region The degree of profitability of intercropping system depends on
+the pattern of rainfall distribution and the risk factors faced by either of the crops
+besides the proportion of companion crops.
+Crop sequences
+It is possible to have double cropping involving sunflower in drylands in areas
+receiving more than 750 mm rainfall with a soil moisture storage capacity of more
+than 20 cm of available moisture. A large number of productive and remunerative
+crop sequences involving sunflower are identified for various regions/states of the
+country.
+Suggested crop sequences involving sunflower for different states/regions of India
+S. No
+State
+Situation
+Crop Sequence
+1.
+Karnataka
+Southern region
+Rainfed
+Sunflower-finger millet
+Irrigated
+Rice-sunflower
+Groundnut-sunflower
+Sorghum-soybean-sunflower
+Cotton-sunflower
+Maize-sunflower -groundnut
+Sunflower-groundnut
+North region
+Rainfed
+Fallow-sunflower
+Mungbean-sunflower
+Sunflower-chickpea
+Sunflower-safflower
+Irrigated
+Cotton-sunflower
+Rice-sunflower
+Soybean-sunflower
+Maize-sunflower
+Sunflower-chickpea
+Sunflower-groundnut
+2.
+Maharashtra
+Vidarbha
+Sorghum-sunflower
+Rainfed
+Kharif pulses-sunflower
+Sunflower-safflower
+Sunflower-chickpea
+Irrigated
+Cotton-sunflower
+Sorghum-sunflower
+Groundnut-sunflower
+Marathwada
+Rainfed
+Soybean-sunflower
+Kharif pulses-sunflower
+Sunflower-chickpea
+Irrigated
+Ground nut-sunflower-sesame
+Cotton-sunflower
+Pigeon pea-sunflower
+Pigeonpea-sunflower
+Sorghum-sunflower
+Maize-cowpea (F)
+Groundnut-sunflower
+Soybean-sunflower
+Western Maharashtra
+Rainfed
+Kharif pulses-sunflower
+Soybean-sunflower
+Irrigated
+Cotton-sunflower
+Sunflower-groundnut
+3.
+Andhra Pradesh (Telangana and Rayalaseema)
+Rainfed
+Kharif pulses-sunflower
+Millets-sunflower
+Groundnut-sunflower
+Sorghum-sunflower
+Irrigated
+Rice-sunflower-mungbean
+Rice-sunflower
+Sesame-sunflower-groundnut
+Groundnut-sunflower
+Sorghum-sunflower
+4.
+Tamil Nadu
+Irrigated
+Groundnut-sunflower
+Mungbean-rice-sunflower
+Sunflower-rice-sesame
+Sunflower-rice
+5.
+Non-traditional areas (Irrigated)
+Punjab, Haryana,
+Maize-potato-sunflower
+Uttar Pradesh, Bihar
+Cotton-sunflower
+Fodder-potato-sunflower
+Fodder -mustard-sunflower
+Urdbean-mustard -sunflower
+Groundnut -mustard-sunflower
+Orissa, Chhattisgarh,
+Rice-sunflower
+West Bengal
+Soybean-sunflower
+Rice-potato-sunflower
+Emerging cropping systems
+Several new cropping systems are evolving over the years in various sunflower growing
+regions of the country due to weather related issues.
+Area
+Emerging cropping systems
+Bengaluru
+Cotton-sunflower
+Maize-sunflower
+Soybean-sunflower
+Sunflower-groundnut/chickpea
+Akola
+Soybean-sunflower
+Greengram-sunflower
+Sunflower-chickpea
+Sunflower-sorghum
+Latur
+Groundnut- sunflower
+Maize- sunflower
+Soybean- sunflower
+Sunflower-groundnut/chickpea
+Tornala
+Greengram- sunflower
+Maize- sunflower
+Pigeonpea- sunflower
+Bajra- sunflower
+Raichur
+Bajra - sunflower
+Mazie- sunflower
+Soybean- sunflower
+Sunflower-chickpea
+Crop rotations
+Growing sunflower after sunflower should be avoided as it increases pest and
+disease complex and depletes the soil nutrients resulting in low yield.
+Prefer legumes in sequence with sunflower for better productivity and
+sustainability. Sunflower yielded higher succeeding mungbean or cowpea at
+Raichur, soybean or mungbean at Latur compared to fallow.
+The contribution of residual fertility from previous crop should be considered
+while deciding fertilizer schedule for sunflower in cropping sequence.
+Under rice-fallow situation, sowing of sunflower should be done as early as
+possible i.e., a week after the harvest of rice to realize higher yield of sunflower.
+In sunflower-chickpea crop sequence, incorporation of sunflower stalks had no
+adverse effect on chickpea productivity.
+Sunflower after/before groundnut in Alfisols and sunflower after soybean in
+Vertisols performs well. This forms an essential practice for supporting integrated
+nutrient and pest management practices.
+Agronomic Management
+Tillage and seed bed preparation
+Sunflower requires well prepared seed bed for better germination, establishment
+and growth. In light textured soils, plough once or twice followed by planking and
+harrowing for obtaining desired tilth and weed-free seed bed. Wherever soils are
+medium to heavy, harrow once or twice immediately after rains and/or when soil
+moisture is favourable. After the tillage and leveling, the land can be laid into ridges
+and furrows to the required row spacing using tractor or bullock drawn ridger in
+medium and heavy textured soils while in lighter soils, the sowing can be done in flat
+bed and later ridges can be formed at 30-35 days after sowing. Ridges and furrows
+land configuration at Akola, Latur, Raichur and Savalvihir; Broad Bed Furrow at
+Nandyal are recommended to retain higher moisture under rainfed conditions.
+Alternatively, reduced tillage (tractor drawn cultivator twice and harrowing once in
+red soils, tractor drawn cultivator once followed by harrowing twice in black soils)
+gives similar yields of sunflower as with conventional tillage (ploughing two times
+and harrowing twice) and is economical. Avoid low lying areas and make necessary
+provision for safe drainage in ill-drained soils. For growing sunflower after puddled
+rice, ploughing with tractor drawn mould board plough followed by rotovator twice
+helps in better germination and seed yield on sandy loam soils.
+Seeding time
+Although sunflower is recommended for cultivation in all the seasons, its
+performance is superior in rabi or spring/early summer due to favourable factors such
+as irrigation support, clear sunny weather and low incidence of insect pests and
+diseases. During rabi season, prefer early planting to derive the benefit of residual
+moisture at planting time. Sowing time should be decided in such a way that the
+flowering and seed filling stages of the crop do not coincide with continuous rainy
+period or high temperatures above 38°C. The suggested sowing dates for different
+situations are as follows:
+For traditional areas, during kharif (rainy season), second fortnight of June to mid
+July, in light soils and up to second fortnight of August, for heavy soils. In rabi
+(winter season), the crop can be sown from September to first fortnight of October.
+Recommended sowing time for sunflower
+Centre
+Kharif
+Rabi
+Summer
+Spring
+Maharashtra
+July 1st
+1st FN of
+Last week of
+week
+October
+January to First
+week of
+February.
+Karnataka
+July
+2ⁿᵈ FN of
+January to 1ˢᵗ
+September to 1st
+FN of February.
+FN of October
+Tamil Nadu
+July 15
+November 1
+February 15
+Andhra Pradesh
+July 10 to
+2ⁿᵈ FN of
+August 20
+November
+Punjab, Haryana, Uttar
+January to
+Pradesh, Bihar, West
+February
+Bengal, Odisha and
+end
+Chhattisgarh
+FN: Fortnight
+Seed rate
+Optimum seed rate for sunflower depends on the quality of the seed used and the
+seed bed condition. Normally, a seed rate of 5 kg/ha should be adequate to achieve the
+required plant stand. Due to uncertainty of adequate soil moisture in the seed zone and
+germinability of seed lower than the prescribed standard, it is safer to go in for higher
+seed rates and then thin out the excess seedlings to achieve optimum plant population.
+A lower seed rate is required for hand dibbling and higher seed rates for placing the
+seed behind the plough or seed drill through drawtube.
+The suggested seed rates for different situations are as follows:
+Rainfed
+Irrigated
+Variety
+6-7 (kg/ha)
+5-6 (kg/ha)
+Hybrid
+5-6 (kg/ha)
+4-5 (kg/ha)
+Pre-soaking and seed treatment
+For quick germination and better stand establishment in dryland conditions, soak
+the seed in fresh water (1:1 W/V) for about 10 hours and shade dry. Seed should be
+treated with thiram or captan @ 2-3 g/kg of seed to protect from seed-borne diseases.
+Seed treatment with metalaxyl @ 6 g/kg can protect the crop against downy mildew
+disease. Treat the seed with imidacloprid @ 5 g/kg before sowing against insect
+vectors for the necrosis management.
+Spacing and plant population
+Sunflower is a mono-head plant and has limited plasticity for adjustment for
+variations in plant population through varying head diameter up to a certain extent.
+Hence maintenance of optimum plant population is essential for realizing high yields.
+The inter and intra-row spacing recommended in different soils are:
+Soil
+Spacing (cm)
+Optimum plant population/ha
+Light
+45 X 30
+74,000
+Heavy
+60 x 30
+55,000
+In general, prefer wider spacing of 60 cm between rows and 30 cm within the
+row for hybrids and long duration populations. For short duration and dwarf varieties
+(Morden), follow 45 X 30 cm spacing. Either normal planting geometry under ridges
+and furrows (60 x 30 cm) or broad bed furrow with paired row plating is
+recommended for optimum yields.
+Thinning
+Though sunflower has wide plasticity for variation in plant population, it is highly
+susceptible to competition from more than one plant per hill. Maintenance of optimum
+population by judicious thinning at 10-15 days after germination to retain single
+healthy plant per hill is essential for obtaining higher yields, besides easy intercultural
+operations. Additional yield advantage by practicing thinning ranged from 18 to 23%
+with an additional net returns ranging from Rs.4000/ha to 5100/ha.
+Manures and Fertilizers
+Sunflower is a heavy feeder and a tonne of crop removes as much as 63.3 kg N,
+19.1 kg P₂0₅, 126.2 kg K₂O, 11.7 kg S, 68.3 kg Ca, 26.7 kg Mg, 47g Zn and 1075 g
+Fe. Inadequate or imbalanced use of fertilizer has been one of the critical constraints
+in sunflower production. Incorporate 7-8 t/ha of well decomposed FYM/compost 2-3
+weeks prior to sowing. Apply recommended levels of nutrients based on soil test
+values.
+For efficient use of applied fertilisers, adopt fertiliser-cum-seed drills. In case
+seeding is done by country plough, attach tube for proper placement of fertilisers.
+Prefer single superphosphate as source of P as it also supplies sulphur which plays an
+important role in increasing oil yield. Depending on specific deficiencies and based on
+soil test values, take up micronutrient correction in those specific areas. The fertiliser
+recommendations specific for each state are given below:
+Fertilizer (kg/ha)
+State
+N
+P₂O₅
+K20
+Andhra Pradesh
+Rainfed (Rabi)
+60
+60
+30
+Irrigated
+60
+90
+30
+Karnataka
+Rainfed (Rabi)
+50
+25
+25
+Irrigated
+60
+75
+60
+Maharashtra
+Rainfed
+40
+60
+0
+Irrigated
+60
+95
+60
+Tamil Nadu
+Rainfed
+40
+20
+20
+Irrigated
+60
+90
+60
+Uttar Pradesh, Punjab, Bihar and Haryana
+80
+60
+40
+Rice fallow situation
+Rainfed
+80
+60
+40
+Irrigated
+40
+40
+20
+West Bengal, Bihar, Odisha, Chhattisgarh,
+Madhya Pradesh
+Irrigated
+80
+60
+40
+Adjust fertiliser dose based on soil test values. Apply 50% of the nitrogen and
+entire dose of P₂O₅ and K₂O at planting, preferably in the form of band placement. In
+dry lands, top dress rest of the nitrogen at/around 30 days of crop growth depending
+on rainfall and soil moisture preferably at the time of interculture. For the irrigated
+crop, apply the remaining nitrogen in two equal splits first at 30 days after sowing
+(DAS) and the second at 30 days thereafter.
+Sources of fertilizers: The source of nutrients can be urea (46% N) or DAP (18% N,
+46% P₂O₅) for N, single super phosphate (16% P₂O₅, 12% S) or DAP for P and
+muriate of potash (60% K₂O) for K.
+Fertilizer management in cropping systems
+The fertilizer schedule may be decided based on the prevailing cropping
+systems of the region. For intercropping system of soybean + sunflower (2:1) in
+Vidarbha region of Maharashtra, application of 100% recommended dose of fertilizer
+(RDF) to soybean and 50% RDF to sunflower as basal on area basis and top dressing
+of 50% N to sunflower is advocated to get highest yield and returns. In Vertisols of
+Marathwada region of Maharashtra, fertilize pigeonpea + sunflower (1:1)
+intercropping system with RDF of pigeonpea on area basis along with 100% N (50%
+as basal and 50% as top dress) to sunflower component for higher productivity and
+profit. In groundnut + sunflower (3:1) intercropping system at Coimbatore and
+Raichur, it is suggested to apply recommended N:P₂O₅:K₂O to groundnut on area
+basis and recommended P₂O₅:K₂O and 50% N as basal or top dress to sunflower for
+higher production and net returns. In Telangana region, on Alfisols of Andhra
+Pradesh, for the intercropping systems of sunflower + groundnut (1:5) and
+sunflower+pigeonpea (2:1), it is desirable to apply RDF of sunflower to the
+intercropping systems for maximum returns under rainfed conditions. Balanced
+fertilization with or without supplementation of FYM @ 5t/ha alongwith RDF to
+kharif crops (soybean in Akola and Latur, sunflower at raichur) or to spring crop
+(sunflower at Dholi) or 150% RDF (145:145:90 kg N:P₂O5:K₂O/ha ) to both crops
+(groundnut in Bengaluru) was effective.
+Biofertilizers for reducing nutrient requirement under rainfed condition: The
+opportunity of reducing the N requirement by use of non-symbiotic bioinoculants was
+assessed of their magnitude of contribution. In Rayalaseema region of Andhra
+Pradesh (Nandyal) and Vidharba region of Maharashtra (Akola), in Alfisols at
+Bangaluru, in alluvial soils of Bihar and in Alfisols of Coimbatore seed treatment
+with Azospirillum and/or Azotobacter can save 50% recommended nitrogen
+fertilization amounting to a saving of 20-30 kg N/ha.
+In Northern part of Karnataka for sunflower-chickpea sequence, it is possible
+to substitute 50% P₂O₅ needs of chickpea by seed treatment with PSB along with
+application of 5 t/ha FYM when sunflower is grown with recommended P. In
+Marathwada region of Maharashtra, in soybean-sunflower cropping system on
+Vertisols, it is profitable to substitute 50% P₂O₅ for sunflower by seed treatment with
+PSB and application of 5 t FYM/ha when the preceding soybean is supplied with
+recommended P₂O₅. In high P fixation Alfisols, use of PSB in sunflower - sorghum
+cropping system can meet 50% of P₂O₅ (30kg) requirement of sorghum.
+Incorporation of crop residues of kharif sunflower on the performance of rabi
+crop (soybean at Coimbatore and Chickpea at Raichur, Latur and Akola) has not
+shown any adverse affect on the succeeding crop. At Akola in sunflower-chickpea
+sequence, incorporation of sunflower stalks treated with cellulolitic micro-organisms
+can reduce fertilizer needs of chickpea by 25% besides increasing net returns.
+Sulphur fertilization: Sulphur is emerging as fourth major nutrient especially for
+oilseeds due to its involvement in oil synthesis. S deficiency is widespread across soil
+types and crops. Sunflower has been found to respond to direct and residual sulphur
+fertilisation. In Vidarbha region of Maharashtra, application of sulphur @ 20 kg/ha
+through ammonium sulphate or single super phosphate significantly enhances the
+yield and returns from sunflower. In Vertisols of Marathwada region of Maharashtra
+40kg S/ha through single super phosphate gives higher seed yields and profit. In
+Telangana region of Andhra Pradesh, use of sulphur @ 45 kg/ha once in the cropping
+system (rice-sunflower and sunflower-groundnut) benefits the seed and oil yield
+besides maintaining soil fertility especially sulphur. Applying 40 kg S/ha as single
+super phosphate at Savalvihir and 40 kg S/ha as ammonium sulphate at Nimpith were
+efficient. Additional yield obtained through sulphur fertilization ranged from 10 to
+45%. The additional net returns from sulphur fertilization ranged from 1200 to
+Rs.3200/ha.
+Boron application: Providing directed spray of borax (0.2% i.e. 2 g/l of water) to
+capitulum at ray floret opening stage increases seed filling, yield and oil content. A
+spray mixture of 500 l/ha is required. Dissolve required quantity of borax (2 g/1) in
+small quantity of hot water and make up the required volume. Alternatively, 'Solubor'
+may be used directly at the recommended concentration. Increase in seed yield due to
+boron application ranged from 24-30% with additional net returns of Rs.2400 to
+Rs.2900/ha. Under situations of clear boron deficiency in soils (the critical soil boron
+concentrations in soil 0.51 mg/kg), for sunflower involved cropping systems apply
+boron @ 1kg/ha (borax 11kg/ha) in alternate years.
+Weeding and interculture
+The loss of yield in sunflower due to weeds is to the tune of 26-50%. Timely
+weeding and interculture is a must for checking weed growth and obtaining full
+benefits from applied nutrients and soil moisture. Provide two hoeings followed by
+one hand weeding at an interval of 15 days commencing from 15-20 DAS.
+Alternatively, use of alachlor (Lasso 50 EC) 2 Ir/ha or pendimethalin (stomp 30 EC)
+3.3 Ir/ha or fluchloralin (Basalin 45% EC) 2.2 Ir/ha in 600 litres of water as pre-
+emergence spray on the same evening after sowing (ensure enough soil moisture at
+the time of weedicide spray) followed by one hand weeding and interculture at 30-35
+DAS provide effective management of weeds. Alternatively, pendimethalin (stomp 30
+EC) 3.3 Ir/ha (pre-emergence) + Propaquizafop (Agil 10 EC) @ 620 ml /ha at 15-20
+DAS (post emergence) followed by one intercultivation at 30 DAS proved to be
+efficient in the management of weeds. Additional net returns of Rs.8300 to Rs.
+9500/ha over unweeded control can be realised due to timely weed management. In
+Vertisols, use of herbicide becomes essential due to unfavourable soil/moisture
+conditions for manual weed control. Application of pendimethalin @ 1.0 kg a.i./ha as
+pre-emergence followed by interculture at 21 DAS and hand weeding at 40DAS was
+effective and profitable resulting in a B:C ratio of 2.98. Application of pendimethalin
+(stomp 30 EC) 3.3 Ir/ha (PE) + Quizalofop-ethyl (Targa Super 5 EC) @ 750 ml/ha
+(post emergence) at 15-20 DAS is recommended for Vertisols.
+Earthing up may be done when the crop is 60-70 cm tall when sown in flat bed to
+prevent lodging especially in Alfisols.
+Moisture conservation practices
+As the sunflower is cultivated in Vertisols and Alfisols in large areas, soil
+moisture conservation techniques play an important role in achieving higher yields
+under rainfed conditions. In black soils, compartmental bunding is recommended in
+low rainfall areas. In other areas, levelling of land with field bunds is helpful to
+control soil and water erosion by increasing the opportunity time for infiltration. In
+red soil, deep tillage to a depth of 25-30 cm is recommended. In both the soils,
+opening furrows in between rows after 30-35 days of sowing results in enhanced
+yields to the extent of 16 - 20% over farmers' practice.
+Irrigation management
+Depending upon soils and season, apply irrigation water at an interval of 20-25
+days in case of black soils and 8-10 days in case of red soils as per the schedule
+indicated.
+Broad guidelines for irrigation in different soils in different seasons
+Number of irrigations required
+Season
+Light soils
+Medium soils
+Heavy soils
+Kharif
+3-4
+2-3
+1-2
+Rabi
+4-6
+3-4
+2-3
+Summer
+6-6
+4-5
+3-4
+Avoid excess and too frequent irrigations as such practice predisposes the crop to
+attack of wilt and root rots. Whenever irrigation water is a constraint, provide
+irrigation at the three critical crop growth stages mentioned below for realizing
+optimum response. Avoid moisture stress at these sensitive crop growth stages, as it
+adversely affects seed set, filling and consequently the yield.
+Stage
+Days after planting
+Short duration cultivars
+Long duration cultivars
+Bud initiation
+30-35
+35-40
+Flower opening
+45-50
+55-65
+Seed filling
+55-80
+65-90
+Supplemental pollination
+Honey bees play a very important role in increasing seed set in sunflower more
+particularly in open-pollinated populations. Maintaining 5 hives/ha provides optimum
+requirement besides yielding valuable honey. Wherever bee activity is low, resort to
+supplemental hand pollination on alternate days preferably in the morning hours
+between 8 and 11 a.m. for about 2 weeks. For this purpose, cover the hands with
+muslin cloth and gently caress the heads with fingers and also touch the heads of
+neighbouring plants. Insecticidal spray should be avoided during the blooming period
+as it affects the visit of pollinators (bees). If absolutely essential, spray or dust with
+relatively safer insecticides like endosulfan or phosalone preferably after 3 pm.
+Crop Protection
+The important insect pests and diseases and their management methods are
+described in Table 2 and 3 respectively.
+Bird damage
+Birds, particularly parrots, pose serious problem to sunflower when it is raised
+in isolated and stray pockets. To minimise damage from birds, take up sunflower in
+large contiguous blocks. Safeguard the crop from bird damage during the period from
+seed filling to harvest through effective bird scaring particularly in the morning and
+evening hours. Tying bright reflector ribbons above the crop will support to scare
+away the birds. In addition to birds, rats and squirrels also cause considerable damage
+to plant establishment by picking the seeds after sowing and emerging seedlings.
+Manual watch to scare these rodents and birds ensures good crop stand establishment.
+Harvesting and Threshing
+Sunflower can be harvested at physiological maturity when the back of the head
+turns to lemon yellow colour and the bottom leaves start drying and withering. For
+convenience of safe drying and handling, the crop can be harvested at harvest
+maturity when all leaves dry. Further, delay in harvesting causes reduction in yield
+due to lodging, breakage and termite attack. After separation of the heads, dry them
+for 2-3 days to facilitate easy separation of seed. Thresh the harvested heads either by
+beating with sticks or rubbing or through manual or power operated threshers. Dry the
+seed before storage so as to bring the moisture content to around 9-10%.
+The sunflower thalamus serves as very good animal feed. In the feeding mixture,
+up to 40% sunflower heads can be used to enhance the milk yield.
+Realisable yield potentials
+By adopting the recommended package of practices, on an average, the
+following yields can be realised under various situations.
+Rainfed:
+800-1000 kg/ha
+Assured rainfall areas:
+1000-1500 kg/ha
+Irrigated:
+2000-2500 kg/ha
+The cost of cultivation of sunflower per ha varies between Rs. 40000 - 46000 and
+the net returns works out to be Rs. 20000-30000.
+The average results of performance of improved production technologies
+under real farm situations under varied soil and farming conditions indicate
+improvement in yield to the extent of 10 to 68% over the prevailing farmers' practices.
+Performance of improved technologies on sunflower productivity
+Technology
+Mean yield increase over
+farmers' practice
+Whole package
+68
+Cultivars
+38
+Fertilizers
+23
+Spacing
+42
+Seed treatment
+9
+Thinning
+16
+Biofertilizers
+10
+Weed management
+24 (irrigated)
+Plant protection
+25
+Sulphur and Boron
+35
+Some Critical Dos and Don'ts
+Avoid continuous cropping of sunflower in the same field.
+Take up sunflower plantings in such a way that flowering does not coincide with
+continuous rain and temperature above 38-40°C.
+Avoid cultivation of sunflower in kharif in traditional areas to avoid necrosis disease.
+The incidence of virus disease is less if sown after 15ᵗʰ August.
+Avoid low lying areas for sunflower cultivation to prevent water logging.
+Always use certified seed obtained from authorized seed producing/supplying agencies.
+Treat the seeds with recommended pesticides before sowing.
+Maintain optimum plant stand recommended for particular region.
+Maintain one seedling per hill by thinning at 10-15 days after germination.
+Use presoaked seeds wherever soil moisture in the seed zone is insufficient at planting
+time and to overcome soil crust problem.
+Keep sunflower field weed-free through recommended cultural/ chemical weed control
+practices during first 45 days of crop period.
+In the event of moisture stress, irrigate the crop at the critical stages i.e. bud, flowering
+and seed development stages, spray boron @ 0.2% at ray floret opening stage.
+Do not spray insecticides during the flowering period.
+Wherever bee activity is low, resort to hand pollination.
+Protect the predators such as coccinellids and chrysoperla.
+Take up plant protection measures based on the need and in endemic areas, take
+preventive measures.
+In saline soils, SOW sunflower on ridges and apply additional 20 kg N/ha.
+Table 1. Improved varieties/hybrids of sunflower recommended for different states
+Karnataka
+Hybrids
+BSH-1, MSFH-8, KBSH-1, MSFH-17, Jwalamukhi, Sungene-85, PAC-36, PAC-
+1091, DSH-1, MLSFH-47, KBSH-41, KBSH-42, KBSH 44, Pro.Sun 09, RSFH-1,
+SH-416, KBSH-53, DRSH-1, KBSH 78, RSFH 1887, RSFH130 (Bhadra)
+Varieties
+Morden, TNAUSUF-7, DRSF-108, DRSF-113
+Maharashtra
+Hybrids
+BSH-1, MSFH-8, KBSH-1, MSFH-17, LSH-1, LSH-3, PKVSH-27, Sungene-85,
+PAC-36, PAC-1091, MLSFH-47, KBSH-44, Pro Sun 09, SH-416, DRSH-1, LSFH-
+35, LSFH 171, PDKVSH 952, Phule Bhaskar
+Varieties
+Morden, TNAUSUF-7, Surya, SS-56, LS-11 (Sidheswar), DRSF-108, DRSF-113,
+TAS-82, LSF-8, PKVSF-9, Phule Raviraj
+Andhra Pradesh
+Hybrids
+BSH-1, APSH-11, MSFH-8, KBSH-1, MSFH-17, Jwalamukhi, Sungene-85, PAC-36,
+PAC-1091, MLSFH-47, KBSH-44, Pro.Sun.09, NDSH-1, SH-416, DRSH-1
+Varieties
+Morden, TNAUSUF-7, DRSF-108, DRSF-113
+Tamil Nadu
+Hybrids
+BSH-1, MSFH-8, KBSH-1, MSFH-17, Jwalamukhi, Sungene-85,
+PAC-36, PAC-1091, TCSH-1, MLSFH-47, KBSH-44, Pro.Sun.09, SH.416, DRSH-1,
+CoH 3
+Varieties
+Morden, TNAUSUF-7, CO-1, CO-2, DRSF-108, DRSF-113, COSFV-5
+Punjab
+Hybrids
+BSH-1, KBSH-1, PSFH-67, Jwalamukhi, Sungene-85, PAC-36,
+PSFH-118, KBSH-44, DRSH-1, PSFH-118, PSFH 569, PSH 1962
+Varieties
+Morden, DRSF-108, DRSF-113
+Haryana
+Hybrids
+BSH-1, KBSH-1, Jwalamukhi, Sungene-85, PAC-36, KBSH-44, Pro.Sun.09, HSFH-
+848, DRSH-1
+Varieties
+Morden, DRSF-108, DRSF-113
+Gujarat
+Hybrids
+BSH-1, KBSH-1, Jwalamukhi, Sungene-85, PAC-36, PAC-1091, MLSFH-47,
+KBSH-44, SH-41, DRSH-1.
+Varieties
+GAUSUF-15, Morden, TNAUSUF-7, DRSF-108, DRSF-113
+Other states
+Hybrids
+BSH-1, KBSH-1, Jwalamukhi, Sungene-85, PAC-36, PAC-1091,
+KBSH-44, Pro.Sun.09, DRSH-1
+Varieties
+Morden, TNAUSUF-7, DRSF-108, DRSF-113
+Table 2. Important insect pests of sunflower and their management
+Insect pests
+Pest management practices
+Sucking pests
+Seed treatment with imidacloprid 70 WS @ 5 g/kg of seed
+Leaf hopper (Amrasca biguttula biguttula)
+or imidacloprid 48% @ 8ml/kg seed or Thiamethoxam 30
+FS @ 10 ml/kg seed for protection against sucking pests
+Thrips (Scirtothrips dorsalis, Thrips palmi
+particularly thrips.
+and Frankliniella schultzei)
+Foliar spray of imidacloprid 17.8 SL @ 0.2 ml/l at 15-20
+White fly (Bemesia tabaci)
+days interval for leafhoppers, thrips and whiteflies.
+Foliar spray of malathion 50 EC@ 2ml/l for management of
+whiteflies.
+Defoliators
+Install sex pheromone traps for S. litura @ 10/ha for
+Tobacco caterpillar (Spodoptera litura)
+effective monitoring.
+Bihar hairy caterpillar (Spilarctia obliqua)
+Collect and destroy egg masses and early stage larvae of
+S.litura and S.obliqua from damaged leaves.
+Green semilooper (Thysanoplusia
+orichalcea and Trichoplusia ni)
+Spray profenofos 50EC @ 1ml/l for leaf eating caterpillars.
+Foliar spray of dichlorvos 76 EC @ 1.25ml/l or
+cypermethrin 10EC @ 1.5ml/l for management of Bihar
+hairy caterpillar.
+Head borer, Helicoverpa armigera
+Install sex pheromone traps @ 10/ha for monitoring.
+Spray profenofos 50EC @ 1ml/l
+IPM module: Seed treatment with imidacloprid 70WS
+@ 5g/kg + hand picking and destruction of egg masses
+and early instars of Spodoptera litura and Spilosoma
+obliqua + two sprays of Spinosad 45 SC @ 0.3 ml/l
+effectively reduced sucking pests, defoliators and head
+borer
+*For all foliar sprays, fluid volume shall be 5001/ha. Avoid
+insecticide sprays in the presence of honeybee activity.
+Table 3. Important diseases of sunflower and their management
+Disease and causal organism
+Management practices /Control
+Alternaria leaf spot / blight
+Seed treatment with captan/thiram @ 2.5 g/kg or carbendazim 2.0 g/kg or
+(Alternariaster helianthi)
+Carbendazim + mancozeb (SAAF) @ 3g/kg of seed or seed dressing with
+Pseudomonas fluorescens (P f₁- IIOR) @ 10g /kg seed.
+Foliar spray with hexaconazole /propiconazole @ 1g/l at 45 DAS and P.
+fluorescens (Pf1) @ 1.0 g/l at 60 DAS
+OR
+Two foliar sprays of Carbendazim + mancozeb (SAAF) @ 2g/ 1 or
+Iprodione (Rovral) (5g/10 1) at 30 and 45 DAS or spray with mancozeb
+(3g/101) 3-4 times at 15 days interval from 30 DAS
+Early planting in kharif escapes the disease.
+Sunflower Necrosis Disease
+Follow clean cultivation and remove weeds specially Parthenium spp,
+(Tobacco streak virus)
+Commelina spp etc. from inside and neighbouring areas.
+Seed treatment with imidacloprid (Gaucho-70 WS) @ 5 g/kg of seed
+Two foliar sprays of imidacloprid (Confidor 200 SL) 0.5 ml/ 1 at 45 and 60
+DAS to control the insect vectors.
+Raising of 2-3 rows border crops with sorghum or bajra (sowing 10 days
+prior to the main crop)
+Powdery mildew
+Spray wettable sulphur 80 WP (2 g/l) or karathane 48EC @ 2g/ 1 or
+(Golovinomyces
+Propiconazole @ 1g/1 from initiation of symptoms and two sprays at 15 and
+cichoracearum)
+30 days thereafter.
+OR
+Foliar spray Difenoconazole @ 5g/101 or Triademefan @ 1g/ 1 at 30 and 50
+DAS
+Downy mildew
+In endemic areas avoid continuous sunflower growing, follow crop rotation
+(Plasmopara halstedii)
+3-5 seasons
+Early sowing, shallow planting escapes from the disease.
+Clean cultivation
+Rouging of infected plants reduces the disease incidence.
+In disease prone areas use resistant hybrids
+Seed treatment with metalaxyl 25WP/ Apron 35 SD 3-6 g/kg seed. Two
+sprays of metalaxyl 25 WP (ridomyl 72 WP) 2 g/l at 30 and 45 DAS.
+Sclerotium wilt (Sclerotium
+Seed dressing with captaf/carboxin 3-6 g/kg of seed.
+rolfisii)
+Adding of soil amendments and antagonistic fungi such as Trichoderma
+harizanum incorporated into soil reduces the disease incidence.
+Crop rotation for 3-4 years to be adopted.
+Avoid moisture stress/water logging conditions in the field.
+Charcoal rot
+Seed treatment with thiram 3 to 4 g/ kg of seed.
+(Macrophomina phaseolina)
+Avoid moisture stress during high summer.
+Follow deep ploughing in summer and crop rotation.
+Rust
+Removal and destruction of crop residues, volunteer sunflower plants reduce
+(Puccinia helianthi)
+the disease severity.
+Foliar spray with mancozeb/zineb 2g/ 1 or calixin 1g/ 1 at 30 and/or 45 DAS
+Head rot
+Spray with Copper oxychloride @ 0.4% or mancozeb 0.3% at flowering
+(Rhizopus arrhizus)
+stage (in case continuous rains occurs at 50% flowering stage).

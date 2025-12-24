@@ -1,0 +1,18 @@
+# Ignore Python cache files
+__pycache__/
+*/__pycache__/
+
+# Optional: Ignore Python bytecode files
+*.pyc
+*.pyo
+*.pyd
+
+# Optional: Ignore virtual environments
+venv/
+#.env/
+
+# Optional: Ignore OS or IDE-specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
